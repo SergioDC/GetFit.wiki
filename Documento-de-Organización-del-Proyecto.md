@@ -113,17 +113,17 @@ El **Plan de Implementación** describe en detalle cómo se desarrollará la sol
 Se recomienda organizar el proyecto en directorios básicos:
 
 
-root 
-┣ lib 
-│   ┣ models/             (Clases de datos: User, Group, WeightRecord) 
-│   ┣ services/           (Servicios de Firebase, autenticación, etc.) 
-│   ┣ screens/            (Pantallas principales y subpantallas) 
-│   ┣ widgets/            (Widgets comunes, reusables) 
-│   ┣ l10n/               (Archivos de localización para i18n) 
-│   ┗ main.dart           (Punto de entrada de la app) 
-┣ test/                   (Pruebas unitarias e integración) 
-┣ web/                    (Ajustes específicos para Flutter Web) 
-┗ pubspec.yaml            (Dependencias y configuración)
+root  
+┣ lib  
+│   ┣ models/             (Clases de datos: User, Group, WeightRecord)  
+│   ┣ services/           (Servicios de Firebase, autenticación, etc.)  
+│   ┣ screens/            (Pantallas principales y subpantallas)  
+│   ┣ widgets/            (Widgets comunes, reusables)  
+│   ┣ l10n/               (Archivos de localización para i18n)  
+│   ┗ main.dart           (Punto de entrada de la app)  
+┣ test/                   (Pruebas unitarias e integración)  
+┣ web/                    (Ajustes específicos para Flutter Web)  
+┗ pubspec.yaml            (Dependencias y configuración) 
 
 **Objetivos clave:**
 - Separar la lógica de negocio (servicios, modelos) de la capa de presentación (pantallas, widgets).  
